@@ -1,0 +1,22 @@
+# Data & Large Files
+Data/
+*.zip
+*.tar.gz
+*.rar
+
+# Personal notes & drafts
+My Notes/
+
+# IDE & Editor files
+.claude/
+.gemini/
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
